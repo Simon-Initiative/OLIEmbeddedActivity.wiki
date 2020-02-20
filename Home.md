@@ -36,6 +36,23 @@ Once you've created all the XML files and linked them up you are ready to test a
 
 ### The Activity Files
 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE embed_activity PUBLIC "-//Carnegie Mellon University//DTD Embed 1.1//EN" "http://oli.cmu.edu/dtd/oli-embed-activity_1.0.dtd">
+<embed_activity id="test02b_embeddedapi_class" width="670" height="700" >
+    <title>Test 02b, Embedded Activities - (API Test)</title>
+    <source>webcontent/api/oli.js</source>
+    <assets>
+        <asset name="questions">t02-embedded-activity/webcontent/apitest/parts.xml</asset>		
+        <asset name="style">t02-embedded-activity/webcontent/apitest/qa.css</asset>
+        <asset name="style">t02-embedded-activity/webcontent/apitest/jquery.json-view.css</asset>	
+		<asset name="javascript">t02-embedded-activity/webcontent/apitest/apitest.js</asset>
+		<asset name="javascript">t02-embedded-activity/webcontent/apitest/jquery.json-view.js</asset>
+		<asset name="layout">t02-embedded-activity/webcontent/apitest/apitest.html</asset>		
+    </assets>
+</embed_activity>
+```
+
 ## Step by Step Example of a fragment Activity
 
 ## Step by Step Example of an IFrame Activity
