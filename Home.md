@@ -33,16 +33,42 @@ Once you've created all the XML files and linked them up you are ready to test a
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE embed_activity PUBLIC "-//Carnegie Mellon University//DTD Embed 1.1//EN" "http://oli.cmu.edu/dtd/oli-embed-activity_1.0.dtd">
-<embed_activity id="example_activity" width="670" height="700" >
-    <title>Test 02b, Embedded Activities - (API Test)</title>
-    <source>webcontent/api/oli.js</source>
-    <assets>	
-        <asset name="style">examples/webcontent/example.css</asset>
-        <asset name="javascript">examples/webcontent/example.js</asset>
-        <asset name="layout">examples/webcontent/example.html</asset>		
-    </assets>
-</embed_activity>
+<!DOCTYPE workbook_page PUBLIC "-//Carnegie Mellon University//DTD Workbook Page 3.8//EN" "http://oli.web.cmu.edu/dtd/oli_workbook_page_3_8.dtd">
+<?xml-stylesheet type="text/css" href="http://oli.web.cmu.edu/authoring/oxy-author/oli_workbook_page_3_7.css"?>
+<workbook_page id="example_workbook">
+    <head>
+        <title>Test 03 - Workbook Page Tests (Blank)</title>
+    </head>
+    <body>
+        <section>
+            <title>Empty Section</title>
+            <body>
+                <p>Body goes here</p>
+            </body>
+        </section>
+    </body>
+</workbook_page>
+```
+
+This gives you a rather dreary looking content page and also doesn't contain the custom code we want to run. Let's take a look at what we need to do to replace the body text with a link to our application code. Take a look at the XML below, it shows the exact same workbook page XML but instead of text it now defines what OLI calls an activity. This activity is of type "Learn by Doing" and points to an activity called "example". 
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE workbook_page PUBLIC "-//Carnegie Mellon University//DTD Workbook Page 3.8//EN" "http://oli.web.cmu.edu/dtd/oli_workbook_page_3_8.dtd">
+<?xml-stylesheet type="text/css" href="http://oli.web.cmu.edu/authoring/oxy-author/oli_workbook_page_3_7.css"?>
+<workbook_page id="example_workbook">
+    <head>
+        <title>Test 02a - Embedded Activities</title>
+    </head>
+    <body>
+        <section>
+            <title>Test 02a - Embedded Activities</title>
+            <body>
+                <wb:inline idref="example" purpose="learnbydoing"/>
+            </body>
+        </section>
+    </body>
+</workbook_page>
 ```
 
 ![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage-blank.png)
@@ -52,16 +78,13 @@ Once you've created all the XML files and linked them up you are ready to test a
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE embed_activity PUBLIC "-//Carnegie Mellon University//DTD Embed 1.1//EN" "http://oli.cmu.edu/dtd/oli-embed-activity_1.0.dtd">
-<embed_activity id="test02b_embeddedapi_class" width="670" height="700" >
+<embed_activity id="example_activity" width="670" height="700" >
     <title>Test 02b, Embedded Activities - (API Test)</title>
     <source>webcontent/api/oli.js</source>
-    <assets>
-        <asset name="questions">t02-embedded-activity/webcontent/apitest/parts.xml</asset>		
-        <asset name="style">t02-embedded-activity/webcontent/apitest/qa.css</asset>
-        <asset name="style">t02-embedded-activity/webcontent/apitest/jquery.json-view.css</asset>	
-		<asset name="javascript">t02-embedded-activity/webcontent/apitest/apitest.js</asset>
-		<asset name="javascript">t02-embedded-activity/webcontent/apitest/jquery.json-view.js</asset>
-		<asset name="layout">t02-embedded-activity/webcontent/apitest/apitest.html</asset>		
+    <assets>	
+        <asset name="style">examples/webcontent/example.css</asset>
+        <asset name="javascript">examples/webcontent/example.js</asset>
+        <asset name="layout">examples/webcontent/example.html</asset>		
     </assets>
 </embed_activity>
 ```
