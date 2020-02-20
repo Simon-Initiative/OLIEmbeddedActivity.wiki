@@ -23,11 +23,19 @@ Workbook pages are what OLI is all about. A workbook page is one single page of 
 
 For your convenience we've included three example content packages in the repository:
 
-1. [contentpackage-template.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-template.zip)
-2. [contentpackage-with-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-with-activity.zip)
-3. [contentpackage-with-highstakes-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-with-highstakes-activity.zip)
+* [contentpackage-template.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-template.zip)
+
+* [contentpackage-with-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-with-activity.zip)
+
+* [contentpackage-with-highstakes-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-with-highstakes-activity.zip)
+
+Each of these, if deployed, will create a complete course in OLI. They are fully configured to use all the features of embedded activities and we will use them as the basis for all the examples below.
+
+If you were to unzip the first package, then you should see a structure that looks very much like the one below:
 
 ![Content Package Layout](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/oli-content-layout.png)
+
+This is the standard layout of a content package.
 
 Once you've created all the XML files and linked them up you are ready to test and deploy your content. We encourage you to contact us to get accounts on one of our development servers so you can try out the entire process of development, deploy and test. All in all you will be following the process workflow shown below:
 
