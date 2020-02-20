@@ -29,6 +29,8 @@ Once you've created all the XML files and linked them up you are ready to test a
 
 ### The OLI Workbook Page
 
+![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage.png)
+
 ### The Activity Files
 
 ## Step by Step Example of a fragment Activity
