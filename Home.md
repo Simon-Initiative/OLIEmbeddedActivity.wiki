@@ -31,6 +31,19 @@ Once you've created all the XML files and linked them up you are ready to test a
 
 ![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage.png)
 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE embed_activity PUBLIC "-//Carnegie Mellon University//DTD Embed 1.1//EN" "http://oli.cmu.edu/dtd/oli-embed-activity_1.0.dtd">
+<embed_activity id="example_activity" width="670" height="700" >
+    <title>Test 02b, Embedded Activities - (API Test)</title>
+    <source>webcontent/api/oli.js</source>
+    <assets>	
+        <asset name="style">examples/webcontent/example.css</asset>
+        <asset name="javascript">examples/webcontent/example.js</asset>
+        <asset name="layout">examples/webcontent/example.html</asset>		
+    </assets>
+</embed_activity>
+```
 
 ![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage-blank.png)
 
