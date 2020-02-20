@@ -50,7 +50,11 @@ Once you've created all the XML files and linked them up you are ready to test a
 </workbook_page>
 ```
 
-This gives you a rather dreary looking content page and also doesn't contain the custom code we want to run. Let's take a look at what we need to do to replace the body text with a link to our application code. Take a look at the XML below, it shows the exact same workbook page XML but instead of text it now defines what OLI calls an activity. This activity is of type "Learn by Doing" and points to an activity called "example". 
+This gives you a rather dreary looking content page and also doesn't contain the custom code we want to run. In fact if you were to view this in OLI then it would look much like the screenshot below:
+
+![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage-blank.png)
+
+Let's take a look at what we need to do to replace the body text with a link to our application code. Take a look at the XML below, it shows the exact same workbook page XML but instead of text it now defines what OLI calls an activity. This activity is of type "Learn by Doing" and points to an activity called "example". 
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -70,8 +74,6 @@ This gives you a rather dreary looking content page and also doesn't contain the
     </body>
 </workbook_page>
 ```
-
-![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage-blank.png)
 
 ### The Activity Files
 
