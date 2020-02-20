@@ -21,6 +21,12 @@ Most content developers will be using an authoring environment to create this co
 
 Workbook pages are what OLI is all about. A workbook page is one single page of HTML learning content. Currently all content comes in the form of XML and for every workbook page that appears in your course there will be a corresponding workbook page in your content package. 
 
+For your convenience we've included three example content packages in the repository:
+
+1. [contentpackage-template.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content Package Templates/contentpackage-template.zip)
+2. [contentpackage-with-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content Package Templates/contentpackage-with-activity.zip)
+3. [contentpackage-with-highstakes-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content Package Templates/contentpackage-with-highstakes-activity.zip)
+
 ![Content Package Layout](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/oli-content-layout.png)
 
 Once you've created all the XML files and linked them up you are ready to test and deploy your content. We encourage you to contact us to get accounts on one of our development servers so you can try out the entire process of development, deploy and test. All in all you will be following the process workflow shown below:
