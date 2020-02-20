@@ -1,3 +1,11 @@
+Some useful help:
+
+We've tried to make this guide as easy to use as possible with lots of examples to go with the explanations. For a listing of all examples and files please take a look at the repository:
+
+* [Content Packages](https://github.com/Simon-Initiative/OLIEmbeddedActivity/blob/master/Content%20Package%20Templates/)
+
+* [Activity Examples](https://github.com/Simon-Initiative/OLIEmbeddedActivity/blob/master/Examples/)
+
 ## Table of Contents
 1. [Upfront Information](#upfront-information)
    1. [The OLI Content Package](#the-oli-content-package)
