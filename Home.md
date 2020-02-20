@@ -15,7 +15,17 @@ To get started creating a new embedded activity (also sometimes called a custom 
 
 ### The OLI Content Package
 
+To get started we will have to explain how your activity is situated within the broader structure of an OLI content package. A content package is what the OLI course builder uses to create and deploy a new course. It is a folder that holds all the files and information needed to build a full course. 
+
+Most content developers will be using an authoring environment to create this content package and reserve space where custom activities will be placed later. Your task is to obtain the content package folder and insert the activity files in the correct places and make the appropriate links in workbook pages. 
+
+Workbook pages are what OLI is all about. A workbook page is one single page of HTML learning content. Currently all content comes in the form of XML and for every workbook page that appears in your course there will be a corresponding workbook page in your content package. 
+
 ![Content Package Layout](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/oli-content-layout.png)
+
+Once you've created all the XML files and linked them up you are ready to test and deploy your content. We encourage you to contact us to get accounts on one of our development servers so you can try out the entire process of development, deploy and test. All in all you will be following the process workflow shown below:
+
+![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/oli-workflow.png)
 
 ### The OLI Workbook Page
 
