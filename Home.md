@@ -23,9 +23,9 @@ Workbook pages are what OLI is all about. A workbook page is one single page of 
 
 For your convenience we've included three example content packages in the repository:
 
-1. [contentpackage-template.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content Package Templates/contentpackage-template.zip)
-2. [contentpackage-with-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content Package Templates/contentpackage-with-activity.zip)
-3. [contentpackage-with-highstakes-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content Package Templates/contentpackage-with-highstakes-activity.zip)
+1. [contentpackage-template.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-template.zip)
+2. [contentpackage-with-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-with-activity.zip)
+3. [contentpackage-with-highstakes-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-with-highstakes-activity.zip)
 
 ![Content Package Layout](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/oli-content-layout.png)
 
