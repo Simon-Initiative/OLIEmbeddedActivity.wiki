@@ -125,6 +125,118 @@ Ultimately the effectiveness of your custom activity can only be determined by l
 
 Most of what you get when you use the OLI embedded activity framework is an API that allows you to operate within an information rich environment. The API allows you to obtain information about the student using your activity, but it also provides a means to log data in such a way that existing data analytics systems can easily generate reports and analyses.
 
+Before you can start using the API you need to obtain a pointer to the API object. If you've created a fragment based activity then you can simply make calls directly on **APIActivity**. If you're running your activity in an IFrame then you will need to access it through **window.parent.APIActivity**.
+
+### Bootstrap API
+
+### Resource Management Calls
+
+* **findResourceByExtension** (anExtension)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **findResourcesByExtension** (anExtension)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **findResourceByType** (aType)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **findResourcesByType**(aType)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **getScript**(aURL, aPath, aCallback)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **getFile** (aURL,aPath,aCallback)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+### Logging Calls
+
+* **logNavigation** (qId,aRoute)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logProblemComplete** (qId)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logCorrect** (qId, aDataBlock)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logInCorrect** (qId, aDataBlock)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logCorrectStep** (qId, aStepId, aDataBlock)  
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logInCorrectStep** (qId, aStepId, aDataBlock)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logHint** (qId, aFeedback)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
 # Useful Links
 
 * [[Frequently Asked Questions|FAQ]]
