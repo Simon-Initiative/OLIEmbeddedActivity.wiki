@@ -130,3 +130,4 @@ Most of what you get when you use the OLI embedded activity framework is an API 
 * [[Frequently Asked Questions|FAQ]]
 * [Simon OLI JavaScript Library](https://github.com/Mindtoeye/simon-oli-javascript) the code that forms the basis for the API and library discussed in this wiki
 * [CTAT](https://github.com/CMUCTAT/CTAT/wiki/) for questions and help with CTAT tutors
+* [[Sequencing Custom Activities]]
