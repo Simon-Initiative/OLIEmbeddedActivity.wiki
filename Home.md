@@ -57,9 +57,13 @@ Once you've created all the XML files and linked them up you are ready to test a
 
 As an activity developer you will be custom fitting your applications into what OLI calls workbook pages. Each workbook page represents a digital learning content page. You can intersperse one or more custom activities into a page. When OLI loads a page, it will retrieve the page XML from disk, transform it into HTML through the use of XSLT and then send it to the browser. The browser loads the page and loads all the activities embedded in the page one by one. 
 
-Typically you will want to classify your activity as one of the purpose types available in OLI. In our examples in this documentation we use the Learn-by-Doing purpose type, configured by adding: "purpose="learnbydoing" to your activity XML definition. More on that below.
+Typically you will want to classify your activity as one of the purpose types available in OLI. In our examples in this documentation we use the Learn-by-Doing purpose type, configured by adding: **purpose="learnbydoing"** to your activity XML definition. More on that below.
+
+All in all your workbook page with added custom activity will look something like this:
 
 ![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage.png)
+
+In this case we've embedded a drag and drop activity
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
