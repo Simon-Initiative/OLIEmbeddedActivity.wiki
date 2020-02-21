@@ -17,7 +17,8 @@ We've tried to make this guide as easy to use as possible with lots of examples 
 1. [API](#api)
    1. [Bootstrap API](#bootstrap-api)
    1. [Resource Management Calls](#resource-management-calls)
-   1. [Logging Calls](#logging-calls)
+   1. [Basic Logging Calls](#basic-logging-calls)
+   1. [DataShop Logging Calls](#datashop-logging-calls)
 1. [Useful Links](#useful-links)
 
 ## Upfront Information
@@ -201,7 +202,7 @@ Before you can start using the API you need to obtain a pointer to the API objec
       * None
    * **Description**: 
 
-### Logging Calls
+### Basic Logging Calls
 
 * **logNavigation** (qId,aRoute)
    * **Arguments**:
@@ -258,6 +259,8 @@ Before you can start using the API you need to obtain a pointer to the API objec
    * **Returns**:
       * None
    * **Description**: 
+
+### DataShop Logging Calls
 
 # Useful Links
 
