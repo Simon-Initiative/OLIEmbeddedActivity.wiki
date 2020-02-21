@@ -63,7 +63,7 @@ All in all your workbook page with added custom activity will look something lik
 
 ![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage.png)
 
-In this case we've embedded a drag and drop activity
+Before we go into the details of a full example, let's first start with an almost empty workbook page. This might look something like this in XML:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -84,7 +84,7 @@ In this case we've embedded a drag and drop activity
 </workbook_page>
 ```
 
-This gives you a rather dreary looking content page and also doesn't contain the custom code we want to run. In fact if you were to view this in OLI then it would look much like the screenshot below:
+When added to a content package and deployed on the server it will render a very basic content page. In fact it gives you a rather dreary looking content page and also doesn't contain the custom code we want to run. In fact if you were to view this in OLI then it would look much like the screenshot below:
 
 ![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage-blank.png)
 
