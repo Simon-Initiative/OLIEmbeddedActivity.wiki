@@ -15,6 +15,9 @@ We've tried to make this guide as easy to use as possible with lots of examples 
 1. [Step by Step Example of an IFrame Activity](#step-by-step-example-of-an-iframe)
 1. [Adding Logging](#adding-logging)
 1. [API](#api)
+   1. [Bootstrap API](#bootstrap-api)
+   1. [Resource Management Calls](#resource-management-calls)
+   1. [Logging Calls](#logging-calls)
 1. [Useful Links](#useful-links)
 
 ## Upfront Information
