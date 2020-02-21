@@ -118,6 +118,18 @@ Let's take a look at what we need to do to replace the body text with a link to 
 
 ## Step by Step Example of a fragment Activity
 
+```
+function startActivity() {
+  // Turn on massive amounts of console output
+  useDebugging=true;
+  
+  $("#container").text ("The activity is loaded and ready to go.");
+
+  // From this point on you have access to the global object: APIActivity
+  // Use that object to gain access to OLI and logging functionality 
+}
+```
+
 ## Step by Step Example of an IFrame Activity
 
 ## Adding Logging
@@ -131,6 +143,13 @@ Most of what you get when you use the OLI embedded activity framework is an API 
 Before you can start using the API you need to obtain a pointer to the API object. If you've created a fragment based activity then you can simply make calls directly on **APIActivity**. If you're running your activity in an IFrame then you will need to access it through **window.parent.APIActivity**.
 
 ### Bootstrap API
+
+* **startActivity** ()
+   * **Arguments**:
+      * None
+   * **Returns**:
+      * None
+   * **Description**: Create a global function with this name, to be called by the framework when all resources have been processed and loaded. Waiting for this function to be called ensures that your activity page will be booted with all resources loaded in the proper order.
 
 ### Resource Management Calls
 
