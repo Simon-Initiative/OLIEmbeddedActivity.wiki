@@ -1,3 +1,11 @@
+Some useful help:
+
+We've tried to make this guide as easy to use as possible with lots of examples to go with the explanations. For a listing of all examples and files please take a look at the repository:
+
+* [Content Packages](https://github.com/Simon-Initiative/OLIEmbeddedActivity/blob/master/Content%20Package%20Templates/)
+
+* [Activity Examples](https://github.com/Simon-Initiative/OLIEmbeddedActivity/blob/master/Examples/)
+
 ## Table of Contents
 1. [Upfront Information](#upfront-information)
    1. [The OLI Content Package](#the-oli-content-package)
@@ -7,6 +15,11 @@
 1. [Step by Step Example of an IFrame Activity](#step-by-step-example-of-an-iframe)
 1. [Adding Logging](#adding-logging)
 1. [API](#api)
+   1. [Bootstrap API](#bootstrap-api)
+   1. [Resource Management Calls](#resource-management-calls)
+   1. [Basic Logging Calls](#basic-logging-calls)
+   1. [DataShop Logging Calls](#datashop-logging-calls)
+1. [Example Applications](#example-applications)
 1. [Useful Links](#useful-links)
 
 ## Upfront Information
@@ -23,11 +36,11 @@ Workbook pages are what OLI is all about. A workbook page is one single page of 
 
 For your convenience we've included three example content packages in the repository:
 
-* [contentpackage-template.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-template.zip)
+* [contentpackage-template.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/blob/master/Content%20Package%20Templates/contentpackage-template.zip)
 
-* [contentpackage-with-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-with-activity.zip)
+* [contentpackage-with-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/blob/master/Content%20Package%20Templates/contentpackage-with-activity.zip)
 
-* [contentpackage-with-highstakes-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/Content%20Package%20Templates/contentpackage-with-highstakes-activity.zip)
+* [contentpackage-with-highstakes-activity.zip](https://github.com/Simon-Initiative/OLIEmbeddedActivity/blob/master/Content%20Package%20Templates/contentpackage-with-highstakes-activity.zip)
 
 Each of these, if deployed, will create a complete course in OLI. They are fully configured to use all the features of embedded activities and we will use them as the basis for all the examples below.
 
@@ -43,7 +56,15 @@ Once you've created all the XML files and linked them up you are ready to test a
 
 ### The OLI Workbook Page
 
+As an activity developer you will be custom fitting your applications into what OLI calls workbook pages. Each workbook page represents a digital learning content page. You can intersperse one or more custom activities into a page. When OLI loads a page, it will retrieve the page XML from disk, transform it into HTML through the use of XSLT and then send it to the browser. The browser loads the page and loads all the activities embedded in the page one by one. 
+
+Typically you will want to classify your activity as one of the purpose types available in OLI. In our examples in this documentation we use the Learn-by-Doing purpose type, configured by adding: **purpose="learnbydoing"** to your activity XML definition. More on that below.
+
+All in all your workbook page with added custom activity will look something like this:
+
 ![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage.png)
+
+Before we go into the details of a full example, let's first start with an almost empty workbook page. This might look something like this in XML:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -64,7 +85,7 @@ Once you've created all the XML files and linked them up you are ready to test a
 </workbook_page>
 ```
 
-This gives you a rather dreary looking content page and also doesn't contain the custom code we want to run. In fact if you were to view this in OLI then it would look much like the screenshot below:
+When added to a content package and deployed on the server it will render a very basic content page. In fact it gives you a rather dreary looking content page and also doesn't contain the custom code we want to run. In fact if you were to view this in OLI then it would look much like the screenshot below:
 
 ![Development Process](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/workbookpage-blank.png)
 
@@ -82,7 +103,7 @@ Let's take a look at what we need to do to replace the body text with a link to 
         <section>
             <title>Test 02a - Embedded Activities</title>
             <body>
-                <wb:inline idref="example" purpose="learnbydoing"/>
+                <wb:inline idref="example" purpose="learnbydoing" />
             </body>
         </section>
     </body>
@@ -107,6 +128,18 @@ Let's take a look at what we need to do to replace the body text with a link to 
 
 ## Step by Step Example of a fragment Activity
 
+```
+function startActivity() {
+  // Turn on massive amounts of console output
+  useDebugging=true;
+  
+  $("#container").text ("The activity is loaded and ready to go.");
+
+  // From this point on you have access to the global object: APIActivity
+  // Use that object to gain access to OLI and logging functionality 
+}
+```
+
 ## Step by Step Example of an IFrame Activity
 
 ## Adding Logging
@@ -117,8 +150,134 @@ Ultimately the effectiveness of your custom activity can only be determined by l
 
 Most of what you get when you use the OLI embedded activity framework is an API that allows you to operate within an information rich environment. The API allows you to obtain information about the student using your activity, but it also provides a means to log data in such a way that existing data analytics systems can easily generate reports and analyses.
 
+Before you can start using the API you need to obtain a pointer to the API object. If you've created a fragment based activity then you can simply make calls directly on **APIActivity**. If you're running your activity in an IFrame then you will need to access it through **window.parent.APIActivity**.
+
+### Bootstrap API
+
+* **startActivity** ()
+   * **Arguments**:
+      * None
+   * **Returns**:
+      * None
+   * **Description**: Create a global function with this name, to be called by the framework when all resources have been processed and loaded. Waiting for this function to be called ensures that your activity page will be booted with all resources loaded in the proper order.
+
+### Resource Management Calls
+
+* **findResourceByExtension** (anExtension)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **findResourcesByExtension** (anExtension)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **findResourceByType** (aType)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **findResourcesByType**(aType)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **getScript**(aURL, aPath, aCallback)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **getFile** (aURL,aPath,aCallback)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+### Basic Logging Calls
+
+* **logNavigation** (qId,aRoute)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logProblemComplete** (qId)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logCorrect** (qId, aDataBlock)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logInCorrect** (qId, aDataBlock)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logCorrectStep** (qId, aStepId, aDataBlock)  
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logInCorrectStep** (qId, aStepId, aDataBlock)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+* **logHint** (qId, aFeedback)
+   * **Arguments**:
+      * _newX_ - `<Integer>`  X coordinate.
+      * _newY_ - `<Integer>`  Y coordinate.
+   * **Returns**:
+      * None
+   * **Description**: 
+
+### DataShop Logging Calls
+
+# Example Applications
+
+* [[Rocket Chat]]
+
 # Useful Links
 
 * [[Frequently Asked Questions|FAQ]]
 * [Simon OLI JavaScript Library](https://github.com/Mindtoeye/simon-oli-javascript) the code that forms the basis for the API and library discussed in this wiki
 * [CTAT](https://github.com/CMUCTAT/CTAT/wiki/) for questions and help with CTAT tutors
+* [[Sequencing Custom Activities]]
