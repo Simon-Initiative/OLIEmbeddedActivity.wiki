@@ -19,6 +19,7 @@ We've tried to make this guide as easy to use as possible with lots of examples 
    1. [Resource Management Calls](#resource-management-calls)
    1. [Basic Logging Calls](#basic-logging-calls)
    1. [DataShop Logging Calls](#datashop-logging-calls)
+1. [Example Applications](#example-applications)
 1. [Useful Links](#useful-links)
 
 ## Upfront Information
@@ -268,11 +269,11 @@ Before you can start using the API you need to obtain a pointer to the API objec
       * None
    * **Description**: 
 
+### DataShop Logging Calls
+
 # Example Applications
 
 * [[Rocket Chat]]
-
-### DataShop Logging Calls
 
 # Useful Links
 
