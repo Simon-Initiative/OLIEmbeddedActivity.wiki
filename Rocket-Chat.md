@@ -4,3 +4,4 @@ Frequently we have faculty ask for a context specific discussion area that's pla
 
 # Activity Components
 
+![OLI RocketChat Architecture](https://github.com/Simon-Initiative/OLIEmbeddedActivity/wiki/images/rocketchat.png)
